@@ -6,9 +6,9 @@ title: Additional terms and notices
 
 **Effective date: 5 October 2026**
 
-These terms apply to the apps published by Deon O'Brien that link to this page: **Expired**, **Lumina Library**, **SteadyState**, **Voxora** and **Chronicle** (each, "the App"). They add to **[Apple's standard End-User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)** (the "Apple EULA"), which is the licence that governs your use of each App. Nothing here reduces your rights under the Apple EULA or the law. If these terms and the Apple EULA conflict, the Apple EULA prevails, except where these terms give you more protection.
+These terms apply to the apps published by Deon O'Brien that link to this page: **Expired**, **Lumina Library**, **SteadyState**, **Voxy** (formerly Voxora), **Chronicle** and **Spaced** (each, "the App"). They add to **[Apple's standard End-User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)** (the "Apple EULA"), which is the licence that governs your use of each App. Nothing here reduces your rights under the Apple EULA or the law. If these terms and the Apple EULA conflict, the Apple EULA prevails, except where these terms give you more protection.
 
-The publisher is **Deon O'Brien, Dubai, United Arab Emirates**. Contact: **support@sixshot.app**.
+The publisher is **Deon O'Brien, Dubai, United Arab Emirates**. Contact: **appname.support@sixshot.app**, where "appname" is the lowercase name of the App (for example **chronicle.support@sixshot.app** or **expired.support@sixshot.app**).
 
 ## 1. Terms specific to each App
 
@@ -33,12 +33,12 @@ The publisher is **Deon O'Brien, Dubai, United Arab Emirates**. Contact: **suppo
 - **Your content and sources.** Chronicle does not provide podcasts or videos; it works with feeds and files you add. You are responsible for having the right to download, transcribe and keep them, and for following each publisher's and platform's terms.
 - **Your own keys.** If you add your own AI key, requests go from your device to that provider under your agreement with them.
 
-### SteadyState, Voxora and Spaced
+### SteadyState, Voxy and Spaced
 
 - **AI output can be wrong.** These Apps can use Apple Intelligence on your device and, if you add your own API key, third-party AI services. Output may be inaccurate, incomplete or unsuitable. Review it before you rely on or act on it.
 - **Your own keys and accounts.** When you add your own API key, requests go from your device to that provider under **your** agreement with them. You are responsible for that agreement, its fees and its data-handling terms. I do not provide or control those services.
 - **Spaced and study.** Cards drafted by AI can be wrong or miss the point of your material: check a card before you save it and before you rely on it for an exam. Spaced schedules reviews to help you remember, but it does not guarantee results or cover any syllabus.
-- **Voxora and recordings.** You are responsible for making sure you may lawfully record, transcribe and process any audio you capture. Many places require the consent of the people being recorded. Do not use Voxora to record anyone without any consent that the law requires.
+- **Voxy and recordings.** You are responsible for making sure you may lawfully record, transcribe and process any audio you capture. Many places require the consent of the people being recorded. Do not use Voxy to record anyone without any consent that the law requires.
 
 ## 2. Subscriptions and purchases
 

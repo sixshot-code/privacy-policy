@@ -4,7 +4,7 @@ title: Privacy Policy for SteadyState
 ---
 # Privacy Policy for SteadyState
 
-**Effective date: 4 October 2026**
+**Effective date: 18 October 2026**
 
 SteadyState ("the App") is a task and to-do manager for iPhone, iPad, Apple Watch and Mac.
 
@@ -46,7 +46,9 @@ The App does not keep recordings and does not listen in the background.
 
 ## 4. AI features (optional)
 
-SteadyState can help you break a task into steps, suggest reminder times, build a smart list from a sentence you type, and design a colour theme from a description. Each runs **only when you choose to use it**.
+SteadyState can help you break a task into steps, suggest reminder times, build a smart list from a sentence you type, design a colour theme from a description, and find possible duplicate tasks. Each runs **only when you choose to use it**.
+
+Duplicate discovery first matches tasks on your device (identical titles, shared link domains, similar wording). With Apple Intelligence selected, the suggestions are checked on your device and nothing leaves it. With a cloud provider selected, Find Duplicates sends your open tasks' titles, list names, due dates, tag names, link domains (such as amazon.com, never the full address) and subtask titles to that provider. It never sends notes, full URLs or reminders. Manual merging and recovery run locally; recovery snapshots are stored in the private task database and follow its iCloud sync settings.
 
 **Apple Intelligence (on device).** Where your device supports it, these features can run entirely on your device, and nothing leaves it.
 
@@ -125,6 +127,7 @@ If this policy changes materially, I will post the updated version at this URL w
 ## 13. Contact
 
 Questions about this policy, or a data-protection request:
-**support@sixshot.app**
+**steadystate.support@sixshot.app**
 
 ---
+

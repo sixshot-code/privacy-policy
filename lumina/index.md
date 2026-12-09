@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Privacy Policy for Lumina Library
+title: Privacy Policy for Lumina
 ---
-# Privacy Policy for Lumina Library
+# Privacy Policy for Lumina
 
 **Effective date: 4 October 2026**
 
-Lumina Library ("the App") is a reading tracker and library manager for books, series and audiobooks, with optional social features. It is available on iPhone, iPad, Apple Watch and Mac, and has a companion website, Lumina Web, that uses the same account.
+Lumina ("the App") is a reading tracker and library manager for books, series and audiobooks, with optional social features. It is available on iPhone, iPad, Apple Watch and Mac, and has a companion website, Lumina Web, that uses the same account.
 
 The App is published by **Deon O'Brien, Dubai, United Arab Emirates**, referred to below as "we" or "I". For privacy purposes I am the data controller for the processing described here.
 
@@ -115,7 +115,7 @@ We use reasonable technical and organisational safeguards, including encrypted t
 
 ## 11. Children
 
-Lumina Library is not directed to children under 13, and the social features are not for anyone under 13. We do not knowingly collect personal information from children under 13. If you believe a child has an account, contact us and we will remove it.
+Lumina is not directed to children under 13, and the social features are not for anyone under 13. We do not knowingly collect personal information from children under 13. If you believe a child has an account, contact us and we will remove it.
 
 ## 12. Changes to this policy
 
@@ -124,6 +124,7 @@ If this policy changes materially, we will post the updated version at this URL 
 ## 13. Contact
 
 Questions about this policy, or a data-protection request:
-**support@sixshot.app**
+**lumina.support@sixshot.app**
 
 ---
+

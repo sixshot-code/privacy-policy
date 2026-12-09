@@ -19,7 +19,8 @@ Legal pages for the apps published by Deon O'Brien.
 | Lumina Library | [Privacy Policy for Lumina Library](lumina/) |
 | One Big Thing | [Privacy Policy for One Big Thing](one-big-thing/) |
 | SteadyState | [Privacy Policy for SteadyState](steadystate/) |
-| Voxora | [Privacy Policy for Voxora](voxora/) |
+| Voxy (formerly Voxora) | [Privacy Policy for Voxy](voxy/) |
 | Chronicle | [Privacy Policy for Chronicle](chronicle/) |
+| Spaced | [Privacy Policy for Spaced](spaced/) |
 
-Questions: **support@sixshot.app**
+Questions: use the contact address at the end of each app's privacy policy (**appname.support@sixshot.app**, for example **chronicle.support@sixshot.app**).

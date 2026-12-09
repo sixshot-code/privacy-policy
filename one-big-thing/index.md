@@ -78,6 +78,7 @@ If this policy changes materially, I will post the updated version at this URL w
 ## 12. Contact
 
 Questions about this policy, or a data-protection request:
-**support@sixshot.app**
+**onebigthing.support@sixshot.app**
 
 ---
+
