@@ -20,5 +20,6 @@ Legal pages for the apps published by Deon O'Brien.
 | One Big Thing | [Privacy Policy for One Big Thing](one-big-thing/) |
 | SteadyState | [Privacy Policy for SteadyState](steadystate/) |
 | Voxora | [Privacy Policy for Voxora](voxora/) |
+| Chronicle | [Privacy Policy for Chronicle](chronicle/) |
 
 Questions: **support@sixshot.app**
