@@ -4,7 +4,7 @@ title: Privacy Policy for Chronicle
 ---
 # Privacy Policy for Chronicle
 
-**Effective date: 9 December 2026**
+**Effective date: 1 January 2027**
 
 Chronicle ("the App") transcribes podcasts and audio and video files you add, labels who is speaking, remembers the voices of recurring speakers, and uses AI to help you tag, summarise and search what was said.
 
@@ -29,7 +29,7 @@ Everything the App creates or you add is stored locally on your device in the Ap
 
 Downloaded audio and video, the search index and the reference clips are a local cache on the device that made them. They are never synced and are excluded from backup.
 
-The App also keeps a diagnostic log on your device (for example, how long a screen took to respond). It stays on your device unless you choose to copy or share it yourself.
+The App also keeps a diagnostic log on your device: how long a screen took to respond, errors, and what was played and downloaded, with episode and podcast titles. It stays on your device unless you choose to copy or share it yourself. **Settings ▸ Support ▸ Report a Problem** attaches a report made from the end of that log to an email you can read, edit or discard before sending. Episode titles, podcast titles, people's names and voice matches are left out of it. It does include your device model and system version, your device's name, the names of connected audio devices, how many items are in your library, iCloud sync status, and the random identifier iCloud gives this App for your account.
 
 **Keychain.** If you add a login for a private podcast feed, it is stored in your device's Keychain and sent only to that feed's own server over HTTPS. It is not synced or sent to us.
 
@@ -135,7 +135,7 @@ Your library, voiceprints and settings stay until you delete them or delete the 
 
 ## 10. Your choices and your rights
 
-- Turn off any AI feature, the optional cloud model and the optional Mac model in Settings.
+- Turn off any AI feature in Settings.
 - Delete a person, all voiceprints, or your whole library (section 3).
 - Leave out iCloud by turning it off for the App in your device settings.
 - Disconnect Google, and revoke access on Google's page (section 6).
