@@ -1,0 +1,55 @@
+{
+  "checked": "2026-12-27",
+  "jobs": {
+    "bestText": {
+      "gemini": {
+        "input": 4.0,
+        "model": "gemini-4-carbon",
+        "output": 20.0
+      }
+    },
+    "cheapText": {
+      "gemini": {
+        "input": 0.3,
+        "model": "gemini-3.5-flash-lite",
+        "output": 2.5
+      }
+    },
+    "picture": {
+      "gemini": {
+        "model": "gemini-3.1-flash-lite-image",
+        "perPicture": 0.0336
+      }
+    }
+  },
+  "retired": {
+    "gemini-2.0-flash": {
+      "stops": "2026-06-01",
+      "use": "gemini-3.5-flash-lite"
+    },
+    "gemini-2.0-flash-lite": {
+      "stops": "2026-06-01",
+      "use": "gemini-3.5-flash-lite"
+    },
+    "gemini-2.5-flash": {
+      "stops": "2026-12-01",
+      "use": "gemini-3.5-flash-lite"
+    },
+    "gemini-2.5-flash-image": {
+      "stops": "2027-03-15",
+      "use": "gemini-3.1-flash-lite-image"
+    },
+    "gemini-2.5-pro": {
+      "stops": "2026-12-01",
+      "use": "gemini-3.8-flash"
+    },
+    "gemini-3.1-flash-lite": {
+      "stops": "2027-05-07",
+      "use": "gemini-3.5-flash-lite"
+    },
+    "gemini-4-argon": {
+      "stops": "2026-12-15",
+      "use": "gemini-4-carbon"
+    }
+  }
+}
